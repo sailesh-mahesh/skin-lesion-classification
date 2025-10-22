@@ -1,0 +1,18 @@
+{
+  "batch_size": 16,
+  "image_size": [
+    224,
+    224
+  ],
+  "epochs": 20,
+  "learning_rate": 0.0001,
+  "early_stopping_patience": 8,
+  "reduce_lr_patience": 4,
+  "min_lr": 1e-07,
+  "augment_training": true,
+  "use_class_weights": true,
+  "save_best_models": true,
+  "uncertainty_samples": 100,
+  "ood_samples": 200,
+  "id_samples": 500
+}
